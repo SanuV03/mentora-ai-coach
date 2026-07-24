@@ -1,0 +1,16 @@
+# Block ALL .env files anywhere in the project
+.env
+**/.env
+
+# Block ALL Python virtual environments and caches
+**/venv/
+**/__pycache__/
+**/*.pyc
+
+# Block ALL Databases
+**/*.db
+**/mentora.db
+
+# Block ALL Node modules
+**/node_modules/
+**/dist/
