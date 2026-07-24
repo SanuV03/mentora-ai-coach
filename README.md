@@ -100,7 +100,7 @@ mentora/
 │   └── src/
 │       └── App.jsx         # Full UI: dashboard, tutor session, educator view
 ├── README.md
-└── VIDEO_SCRIPT.md
+
 ```
 
 ## 6. Setup Instructions
